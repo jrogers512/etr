@@ -57,6 +57,8 @@ Once allowed/trusted, macOS won't prompt again unless you replace the file. You 
 
 **Prerequisites:**
 
+[go 1.25+](https://go.dev/dl/)
+
 ETR requires libpcap development headers to compile:
 
 **Debian/Ubuntu:**
@@ -93,6 +95,8 @@ git clone https://github.com/tkjaer/etr.git
 cd etr
 go build -o etr ./cmd/etr
 ```
+
+> NOTE: The `etr` binary is stored in `$( go env GOPATH )/bin` by default
 
 ### Homebrew
 
